@@ -1,0 +1,5 @@
+session.json
+bin/
+.DS_Store
+*.png
+assets/attachments/*.png
